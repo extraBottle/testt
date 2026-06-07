@@ -1,0 +1,31 @@
+{
+  "name": "contextaware-voice-home-hub",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.tsx",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "test:webos-smoke": "node scripts/webos-smoke.mjs"
+  },
+  "dependencies": {
+    "@enact/core": "^4.9.8",
+    "@enact/i18n": "^4.9.8",
+    "@enact/sandstone": "^2.9.13",
+    "@enact/spotlight": "^4.9.8",
+    "@enact/webos": "^4.9.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "@vitejs/plugin-react": "^6.0.1",
+    "less": "^4.6.4",
+    "typescript": "^5.4.5",
+    "vite": "^8.0.11"
+  }
+}

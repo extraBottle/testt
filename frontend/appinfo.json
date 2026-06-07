@@ -1,0 +1,25 @@
+{
+  "id": "com.yonsei.contextaware.homehub",
+  "version": "0.1.0",
+  "vendor": "Cornerstone Team",
+  "type": "web",
+  "main": "index.html",
+  "title": "ContextAware Voice Home Hub",
+  "trustLevel": "default",
+  "visible": true,
+  "defaultWindowType": "card",
+  "icon": "icon.png",
+  "largeIcon": "icon.png",
+  "supportTouchMode": "full",
+  "resolution": "1920x1080",
+  "uiRevision": 2,
+  "requiredPermissions": [
+    "applications",
+    "applications.launcher",
+    "applications.operation",
+    "settings",
+    "system",
+    "public",
+    "applications.internal"
+  ]
+}
